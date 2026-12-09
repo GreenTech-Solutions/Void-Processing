@@ -2,41 +2,42 @@
 Version: 2.3.0
 Date: 2026-11-13
   Features:
-    - Void data disks for every item that can be learned, with technologies for void data learning and synthesis.
-    - Learning, refining, ascension and synthesis recipes.
-    - A Void quality tier above legendary.
-    - Items from other mods can be learned and get Void quality.
+    - Void data disks for every item that can be learned, with technologies for void data learning and synthesis
+    - Learning, refining, ascension and synthesis recipes
+    - A Void quality tier above legendary
+    - Items from other mods can be learned and get Void quality
   Locale:
-    - English and Russian text for part 3.
+    - English and Russian text for part 3
 ---------------------------------------------------------------------------------------------------
 Version: 2.2.0
 Date: 2026-11-13
   Features:
-    - Saves with the original Void Processing can switch to this mod.
+    - Saves with the original Void Processing can switch to this mod
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.2
 Date: 2026-10-09
   Bugfixes:
-    - Void processing recipes work only on the planet they were made for.
+    - Void processing recipes work only on the planet they were made for
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.1
 Date: 2026-10-05
   Bugfixes:
-    - Fixed a crash on load when another mod turns the promethium science pack technology into a research trigger.
-    - Tuned void pylons built away from Oratl work only once their platform reaches Oratl.
-    - Void data disk recipes are no longer available from the start. Black hole discovery unlocks the black hole data disk.
-    - With Redrawn Space Connections, Oratl is reachable only through its approach.
+    - Fixed a crash on load when another mod turns the promethium science pack technology into a research trigger
+    - Tuned void pylons built away from Oratl work only once their platform reaches Oratl
+    - Void data disk recipes are no longer available from the start
+    - Black hole discovery unlocks the black hole data disk
+    - With Redrawn Space Connections, Oratl is reachable only through its approach
   Locale:
-    - Oratl is spelled Оратль in Russian.
-    - Oratl is no longer misspelled Oralt in the discovery technology, the data extraction recipe and the tuned pylon description.
+    - Oratl is spelled Оратль in Russian
+    - Oratl is no longer misspelled Oralt in the discovery technology, the data extraction recipe and the tuned pylon description
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.0
 Date: 2026-10-05
   Features:
-    - Supports Factorio 2.1.
+    - Supports Factorio 2.1
   Info:
-    - Published as Void Processing (2.1), a fork of VoidProcessing 2.0.3 by RustyNova.
-    - Saves with the original mod can switch to this one.
+    - Published as Void Processing (2.1), a fork of VoidProcessing 2.0.3 by RustyNova
+    - Saves with the original mod can switch to this one
   Mods incompatible:
     - Void Processing (new)
 ---------------------------------------------------------------------------------------------------
