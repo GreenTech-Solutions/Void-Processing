@@ -1,28 +1,18 @@
 ---------------------------------------------------------------------------------------------------
-Version: 2.3.2
-Date: 2026-12-08
-  Info:
-    - Re-release of 2.3.1, whose upload to the mod portal failed.
----------------------------------------------------------------------------------------------------
-Version: 2.3.1
-Date: 2026-12-08
-  Info:
-    - The changelog is rewritten in plain words for players, and every version lists the mods it made required, optional, incompatible or removed.
----------------------------------------------------------------------------------------------------
 Version: 2.3.0
 Date: 2026-11-13
   Features:
     - Void data disks for every item that can be learned, with technologies for void data learning and synthesis.
     - Learning, refining, ascension and synthesis recipes.
     - A Void quality tier above legendary.
-    - Void quality and learning work with the items of other mods.
+    - Items from other mods can be learned and get Void quality.
   Locale:
     - English and Russian text for part 3.
 ---------------------------------------------------------------------------------------------------
 Version: 2.2.0
 Date: 2026-11-13
   Features:
-    - A save with the original Void Processing switches to this mod without leftover data.
+    - Saves with the original Void Processing can switch to this mod.
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.2
 Date: 2026-10-09
@@ -46,7 +36,7 @@ Date: 2026-10-05
     - Supports Factorio 2.1.
   Info:
     - Published as Void Processing (2.1), a fork of VoidProcessing 2.0.3 by RustyNova.
-    - A save with VoidProcessing can switch to this mod: prototype and setting names are unchanged.
+    - Saves with the original mod can switch to this one.
   Mods incompatible:
     - Void Processing (new)
 ---------------------------------------------------------------------------------------------------
