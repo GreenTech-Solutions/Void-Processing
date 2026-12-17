@@ -1,10 +1,10 @@
 {
   "name": "VoidProcessing-Updated",
   "version": "2.3.3",
-  "title": "Void Processing (2.1)",
-  "author": "RustyNova, updated by Alex Green",
+  "title": "Void Processing Next",
+  "author": "RustyNova, Alex Green",
   "homepage": "https://github.com/GreenTech-Solutions/Void-Processing",
-  "description": "Unleash the power of the void!\nVoid Processing by RustyNova, updated for Factorio 2.1. Prototype names are unchanged, so a save with the original mod can switch to this one.",
+  "description": "After promethium science, build void cores across all five Space Age planets and decode data from a black hole. Make high-quality science packs without quality cycling and reach Void quality above legendary.",
   "factorio_version": "2.1",
   "dependencies": [
     "base >= 2.1.0",
