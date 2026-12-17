@@ -4,6 +4,8 @@ Void Processing Next adds a new tier of science after promethium. To build a voi
 
 There is no new planet to settle. The new destination is Oratl, a black hole off the route to the shattered planet. On the way you pass asteroid fields, then stop in clear space at Oratl.
 
+![A space platform parked at Oratl](https://assets-mod.factorio.com/assets/e1090f8796cae11b3c795de3e1893e99fc6b6816.png)
+
 This is a fork of [Void Processing](https://mods.factorio.com/mod/VoidProcessing) by RustyNova. I ported it to Factorio 2.1 and added item-specific void data disks, void synthesis and the Void quality tier.
 
 ## Before you install
