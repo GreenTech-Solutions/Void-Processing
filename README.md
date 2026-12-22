@@ -22,7 +22,7 @@ Prototype and setting names match upstream. Do not rename them: saves depend on 
 | `migrations/` | Save migrations |
 | `migrated_storage.lua` | Copy of `lua/migrated_storage.lua` from factorio-mod-tools. The check fails if it differs |
 | `locale/` | English and Russian text |
-| `tools/portal/` | Mod portal page (`description.md`) and the script that publishes it |
+| `tools/portal/` | Mod portal page (`description.md`), its gallery (`images/`) and the scripts that publish them |
 
 ## API for other mods
 
