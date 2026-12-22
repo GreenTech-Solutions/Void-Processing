@@ -4,7 +4,7 @@ Void Processing Next adds a new tier of science after promethium. To build a voi
 
 There is no new planet to settle. The new destination is Oratl, a black hole off the route to the shattered planet. On the way you pass asteroid fields, then stop in clear space at Oratl.
 
-![A space platform parked at Oratl](https://assets-mod.factorio.com/assets/e1090f8796cae11b3c795de3e1893e99fc6b6816.png)
+![A space platform parked at Oratl, a black hole](https://raw.githubusercontent.com/GreenTech-Solutions/Void-Processing/master/tools/portal/inline/oratl.jpg)
 
 This is a fork of [Void Processing](https://mods.factorio.com/mod/VoidProcessing) by RustyNova. I ported it to Factorio 2.1 and added item-specific void data disks, void synthesis and the Void quality tier.
 
@@ -18,9 +18,13 @@ Vanilla recipes stay as they are. Assembling machine 3 can also make the void co
 
 The void culture grown on Gleba has to reach Aquilo before it spoils. On Vulcanus the heated core base has to go into a cryogenic plant right away, or it cracks.
 
+![Heated core bases go from a foundry into cryogenic plants on Vulcanus](https://raw.githubusercontent.com/GreenTech-Solutions/Void-Processing/master/tools/portal/inline/core-annealing.jpg)
+
 A tuned void pylon on a platform stopped at Oratl records the black hole's data onto a disk. You decode that data in space while it keeps changing form, then combine it with void cores to make void science packs.
 
 Void science unlocks writing an item onto a void data disk. You can refine the disk up to legendary, and each try can lose it. A disk makes copies of its item at its own quality and is rarely used up. With Void quality on, you can take a legendary disk to Oratl and try to raise it to Void. A failed attempt destroys the disk. A Void-quality science pack holds ten times the research of a normal one.
+
+![A platform at Oratl and a tuned void pylon raising a disk to Void quality](https://raw.githubusercontent.com/GreenTech-Solutions/Void-Processing/master/tools/portal/inline/void-quality.jpg)
 
 ## Settings
 
