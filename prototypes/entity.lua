@@ -18,6 +18,7 @@ data:extend({
             "void-crafting-or-fluid-crafting",
             "void-synthesis",
         },
+        minable = { mining_time = 0.2, result = "void-assembler" },
         crafting_speed = 2,
         corpse = "big-remnants",
         next_upgrade = "nil",
@@ -217,7 +218,7 @@ data:extend({
         crafting_categories = {
             "black-hole-condensing",
         },
-        minable = { mining_time = 0.2, result = "void-pylon" },
+        minable = { mining_time = 0.2, result = "void-pylon-tuned" },
         energy_source =
         {
             type = "electric",

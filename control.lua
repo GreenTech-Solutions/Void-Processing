@@ -4,7 +4,12 @@
 
 local migrated_storage = require("migrated_storage")
 
-local pylon_name = "void-pylon-tuned"
+-- Other mods copy the tuned pylon: Rabbasca with an E.A.R.S. core, Tenebris as a glowing machine for its surface. Every
+-- machine that condenses at the black hole follows the same rule.
+local pylon_names = {}
+for name in pairs(prototypes.get_entity_filtered({ { filter = "crafting-category", crafting_category = "black-hole-condensing" } })) do
+    pylon_names[#pylon_names + 1] = name
+end
 local location_name = "black-hole"
 
 ---@param surface LuaSurface
@@ -17,7 +22,7 @@ end
 ---@param surface LuaSurface
 local function update_surface(surface)
     local disable = not works_on(surface)
-    for _, entity in pairs(surface.find_entities_filtered({ name = pylon_name })) do
+    for _, entity in pairs(surface.find_entities_filtered({ name = pylon_names })) do
         entity.disabled_by_script = disable
     end
 end
@@ -101,7 +106,10 @@ local function on_built(event)
     update_built(event.entity)
 end
 
-local built_filter = { { filter = "name", name = pylon_name } }
+local built_filter = {}
+for _, name in ipairs(pylon_names) do
+    built_filter[#built_filter + 1] = { filter = "name", name = name }
+end
 script.on_event(defines.events.on_built_entity, on_built, built_filter)
 script.on_event(defines.events.on_robot_built_entity, on_built, built_filter)
 script.on_event(defines.events.on_space_platform_built_entity, on_built, built_filter)
