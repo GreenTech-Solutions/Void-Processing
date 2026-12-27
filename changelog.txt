@@ -1,4 +1,15 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.3.5
+Date: 2026-12-27
+  Bugfixes:
+    - Fixed that a tuned void pylon turned into a regular one when mined
+    - Fixed that the harene-infused tuned void pylon worked outside its allowed location
+    - Fixed that a mined void assembler turned into an assembling machine 3
+    - Voidcraft's Void science packs are no longer replaced when Void Processing Next is added to a save
+  Locale:
+    - Fixed the missing name of the Void crystals slurry recycling recipe
+    - Descriptions of void promethium and its slurry tell that Fulgora recycles them
+---------------------------------------------------------------------------------------------------
 Version: 2.3.4
 Date: 2026-12-22
   Locale:
